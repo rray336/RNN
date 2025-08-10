@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Model checkpoints and data
+*.npz
+*.txt
+*.docx
+
+# Output files
+out-*.txt
+smp-*.txt
+
+# Archives
+Archives/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
